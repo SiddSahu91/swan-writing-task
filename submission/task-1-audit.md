@@ -6,6 +6,8 @@ For this task, I analyzed the following three Swan guides:
 - [Add a membership](https://docs.swan.io/topics/accounts/memberships/guide-add-one)
 - [Fix a user binding error](https://docs.swan.io/topics/accounts/memberships/guide-fix-binding-error)
 
+After reviewing the guides, I've described my top five suggestions to improve the docs, one area that I'll leave as-is, and a few additional observations across the Swan doc set.
+
 ## Priority 1 (Account memberships) - Simplify the overview content and real-life example
 
 **Guide**: [Account memberships](https://docs.swan.io/topics/accounts/memberships)
