@@ -283,7 +283,7 @@ I would retain this section as-is because it demonstrates effective conceptual d
 
 Here are a few items that I noticed while parsing through the Swan doc set and my suggestions to make the content even better:
 
-1. **Improve the explanatory content in the API Reference**: We could make query and mutation descriptions more useful by explaining their purpose, prerequisites, and relevant use cases.
+- **Improve the explanatory content in the API Reference**: We could make query and mutation descriptions more useful by explaining their purpose, prerequisites, and relevant use cases.
 
    Where appropriate, we could also provide additional context about input fields, response types, conditional requirements, and possible rejections, including their causes and recommended recovery actions.
 
@@ -291,12 +291,12 @@ Here are a few items that I noticed while parsing through the Swan doc set and m
 
    For example, [Create a service booking REST API](https://docs.zenoti.com/reference/create-a-service-booking).
 
-2. **Introduce navigation based on critical user journeys**: As discussed during my conversation with Racene, we could complement the existing product-based navigation with a dedicated section for critical user journeys (CUJs).
+- **Introduce navigation based on critical user journeys**: As discussed during my conversation with Racene, we could complement the existing product-based navigation with a dedicated section for critical user journeys (CUJs).
 
    For example, a journey for managing account memberships could bring together relevant partnership requirements, conceptual articles, implementation guides, API Reference content, and troubleshooting resources.
 
    Rather than replacing the existing information architecture, this approach would provide an alternative entry point for readers who have a specific outcome in mind but aren't yet familiar with Swan's product structure.
 
-3. **Make cross-references more resilient to content updates**: We could improve the maintainability of procedural guides by using descriptive references to field names, code blocks, and relevant instructions instead of relying on specific line and step numbers. 
+- **Make cross-references more resilient to content updates**: We could improve the maintainability of procedural guides by using descriptive references to field names, code blocks, and relevant instructions instead of relying on specific line and step numbers. 
 
    For example, in the [Add a membership](https://docs.swan.io/topics/accounts/memberships/guide-add-one) guide - **Step 2.1** refers readers to **Step 1.7** for the consent URL, but the instruction specifically addressing that URL is currently in **Step 1.8**.
