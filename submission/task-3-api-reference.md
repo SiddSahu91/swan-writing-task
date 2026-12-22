@@ -10,7 +10,7 @@ Before submitting your request, review the [country-specific requirements](https
 
 ## Example request
 
-Consider a real-world business use case to add a finance assistant to a company account with a German IBAN. The assistant can view account information and manage beneficiaries, but can't initiate payments, manage memberships, or manage cards.
+In this example, you add Max (a finance assistant) to a company account with a German IBAN. The assistant can view account information and manage beneficiaries, but can't initiate payments, manage memberships, or manage cards.
 
 For this example, provide the following additional information:
 
@@ -57,7 +57,7 @@ The following JSON object supplies the values for the `$input` variable in the m
       "firstName": "Max",
       "lastName": "Munster",
       "birthDate": "1990-12-19",
-      "phoneNumber": "+4915510340607"
+      "phoneNumber": "+4915228817386"
     },
     "residencyAddress": {
       "addressLine1": "Parkstraße 42",
@@ -75,11 +75,11 @@ The following JSON object supplies the values for the `$input` variable in the m
 }
 ```
 
-**Note:** If you omit setting a value to `canManageCards`, it inherits the value of `canManageAccountMembership`. Set it explicitly to avoid granting unintended permissions.
+**Note**: If you omit `canManageCards`, it defaults to the value of `canManageAccountMembership`. Set the value of `canManageCards` explicitly to avoid granting unintended permissions.
 
 ## Example successful response
 
-The mutation returns an [`AddAccountMembershipPayload!`](https://api-reference.swan.io/unions/add-account-membership-payload/) union. In this example, Swan creates the membership with the status as `ConsentPending` because granting beneficiary management permissions requires the inviter's consent.
+The mutation returns an [`AddAccountMembershipPayload!`](https://api-reference.swan.io/unions/add-account-membership-payload/) union. In this example, Swan creates the membership with the `ConsentPending` status because granting beneficiary management permissions requires the inviter's consent.
 
 ```json
 {
@@ -109,18 +109,18 @@ Follow these next steps:
 1. Store the returned `accountMembership.id`. You'll need it to send the invitation and bind the membership.
 2. Redirect the inviter to `consentUrl` to provide consent.
 3. When the membership status changes to `InvitationSent`, call the [`sendAccountMembershipInviteNotification`](https://api-reference.swan.io/mutations/send-account-membership-invite-notification/) mutation to send the invitation email.
-4. After the invited member signs in to Swan, complete the [membership binding process](https://docs.swan.io/topics/accounts/memberships/guide-add-one/#bind-member).
+4. After the invited member signs in to Swan, use their [user access token](https://docs.swan.io/developers/using-api/authentication/#tokens-user) to complete the [membership binding process](https://docs.swan.io/topics/accounts/memberships/guide-add-one/#bind-member).
 
 Once the membership status changes to `Enabled`, the member can access the account according to their permissions.
 
 ## Rejection types
 
-The following table describes why an invitation might fail and how the inviter can resolve the issue.
+The following table describes two reasons why Swan might reject a membership request and how the inviter can resolve each issue:
 
 | **Rejection type** | **What it means for the user** | **Recommended action** |
-| --- | --- | --- |
-| `PermissionCannotBeGrantedRejection` | The inviter tried to grant Max permission to manage beneficiaries, but doesn't have this permission themselves. | Request the inviter to remove the permission or have an authorized member who holds it send the invitation. |
-| `MissingPhoneNumberRestrictionRejection` | The inviter didn't provide Max's phone number, which is required to grant permission to manage beneficiaries. | Ask the inviter to enter Max's phone number, including the country code, and try again. |
+|---|---|---|
+| `PermissionCannotBeGrantedRejection` | The inviter tried to grant Max permission to manage beneficiaries, without having that permission themselves. | Request the inviter to remove the permission or have another account member who holds it to send the invitation. |
+| `MissingPhoneNumberRestrictionRejection` | The inviter didn't provide Max's phone number, which is required to manage beneficiaries. | Ask the inviter to enter Max's phone number, including the country code, and try again. |
 
 For the complete list of rejection types, see [`AddAccountMembershipPayload`](https://api-reference.swan.io/unions/add-account-membership-payload/).
 
@@ -130,14 +130,14 @@ For the complete list of rejection types, see [`AddAccountMembershipPayload`](ht
 
 ### What I verified
 
-- Verified the input fields, data types, and required fields against the `AddAccountMembershipInput` and `RestrictedToInput` definitions.
+- Verified the input fields, data types, and required fields against the `AddAccountMembershipInput`, `RestrictedToInput`, and `ResidencyAddressInput` definitions.
 - Cross-checked conditional requirements in the [Account memberships](https://docs.swan.io/topics/accounts/memberships/) guide.
 - Verified the success payload, nested response fields, status values, and rejection types against the API reference.
 - Confirmed that the example response matches the fields requested in the mutation.
 
 I linked to existing schema definitions to avoid duplicating field descriptions and focused on the information that the developer needs to implement this specific use case.
 
-Furthermore, I've explained two specific rejection types because they illustrate different causes of invitation failures: insufficient permissions and missing information. Both are relevant to the example scenario and have actionable resolutions for users.
+Furthermore, I selected the two specific rejection types because they show different causes of membership creation failures: insufficient permissions and missing information. Both are relevant to the example and have actionable resolutions for users.
 
 ### What remains to be tested
 
