@@ -297,8 +297,6 @@ Here are a few items that I noticed while parsing through the Swan doc set and m
 
    Rather than replacing the existing information architecture, this approach would provide an alternative entry point for readers who have a specific outcome in mind but aren't yet familiar with Swan's product structure.
 
-3. In some of the guides, the procedural instructions refer to specific line numbers in accompanying code samples.
-
-   Although these references initially help readers locate fields, they can create maintenance dependencies whenever a code sample is updated.
+3. **Make cross-references more resilient to content updates**: We could improve the maintainability of procedural guides by using descriptive references to field names, code blocks, and relevant instructions instead of relying on specific line and step numbers. 
 
    For example, in the [Add a membership](https://docs.swan.io/topics/accounts/memberships/guide-add-one) guide - **Step 2.1** refers readers to **Step 1.7** for the consent URL, but the instruction specifically addressing that URL is currently in **Step 1.8**.
