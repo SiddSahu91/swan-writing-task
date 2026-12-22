@@ -31,11 +31,13 @@ A member can have a card without having the permission to view the account (`can
 
 ## Help users invite account members
 
-The legal representative of an account or an account member with the `canManageAccountMembership` permission can invite users, but can only grant permissions that they already hold. Depending on your integration, they can send invitations through Swan's Web Banking interface or through your own interface by using Swan's API.
+The account's legal representative or an account member with the `canManageAccountMembership` permission can invite new members. They can grant only the permissions they already hold. 
+
+Depending on your integration, they can send invitations through either Swan's Web Banking interface or your partner interface by using Swan's API.
 
 ### Understand the invitation process
 
-The following steps apply whether you invite account members through Swan's Web Banking interface or by using the API:
+The following steps apply to both invitation methods:
 
 1. An account member with the `canManageAccountMembership` permission creates a membership for the invited user, and then selects their permissions.
 2. The inviter provides consent, if required.
