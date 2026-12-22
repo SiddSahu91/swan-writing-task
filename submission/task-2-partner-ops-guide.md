@@ -1,4 +1,4 @@
-# Manage account memberships
+# Task 2: Manage account memberships
 
 Use this guide to answer questions about membership permissions, invitations, and invitation issues.
 
