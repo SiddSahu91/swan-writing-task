@@ -140,7 +140,7 @@ Additionally, the default behavior of `canManageCards` is documented under [Coun
 
 Readers must navigate to a separate section to understand the behavior of the **canManageCards = not provided** column. Explaining this default behavior immediately before the permissions matrix would make the tables more self-contained and easier to interpret.
 
-Furthermore, the dash (—) symbol that's used in the table isn't defined in the legend.
+Furthermore, the dash (`—`) symbol that's used in the table isn't defined in the legend.
 
 ### Recommended changes
 
@@ -193,7 +193,7 @@ Users typically consult permission matrices to answer a specific question, rathe
 
 The suggested content updates and revised structure also support both developers and non-technical readers by providing more helpful context about managing cards.
 
-**Validation**: Before publishing, I would like to confirm the intended meaning of the dash (—) symbol with the Product team and validate the table headings for accessibility with a fellow tech writer.
+**Validation**: Before publishing, I would like to confirm the intended meaning of the dash (`—`) symbol with the Product team and validate the table headings for accessibility with a fellow tech writer.
 
 ## Priority 4 (Fix a user binding error) - Show error identification before resolution steps
 
