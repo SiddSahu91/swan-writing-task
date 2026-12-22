@@ -1,4 +1,4 @@
-# Add an account membership
+# Task 3: Add an account membership
 
 Use the [`addAccountMembership`](https://api-reference.swan.io/mutations/add-account-membership/) mutation to add a member to an existing account and assign permissions. Authenticate with a [user access token](https://docs.swan.io/developers/using-api/authentication/#tokens-user) that's associated with an existing account member who has the `canManageAccountMembership` permission. The inviter can grant only the permissions that they already have. For more information, refer to the [Add a membership](https://docs.swan.io/topics/accounts/memberships/guide-add-one/) guide.
 
