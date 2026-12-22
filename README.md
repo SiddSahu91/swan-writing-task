@@ -24,15 +24,15 @@ I used ChatGPT at various places of this case study writing task to explore alte
 
 | **Task** | **How I used AI** | **How I checked the output** |
 | --- | --- | --- |
-| Task 1 – Documentation audit | Identified potential documentation improvements and explore alternative content structures. | Compared the suggestions against the original documentation, challenged recommendations that were overly technical, and prioritized improvements based on readability, usefulness, and reader impact. |
-| Task 2 – Partner support content | Drafted support content, simplify technical explanations, and identify potential information gaps. | Requested specific source references and cross-checked membership permissions, invitation workflows, and troubleshooting recommendations against Swan's existing documentation. |
+| Task 1 – Documentation audit | Identified potential documentation improvements and explored alternative content structures. | Compared the suggestions against the original documentation, challenged recommendations that were overly technical, and prioritized improvements based on readability, usefulness, and reader impact. |
+| Task 2 – Partner support content | Drafted support content, simplified technical explanations, and identified potential information gaps. | Requested specific source references and cross-checked membership permissions, invitation workflows, and troubleshooting recommendations against Swan's existing documentation. |
 | Task 3 – Schema to docs | Generated the GraphQL mutation, sample variables, response, and rejection explanations. | Cross-checked the input fields, response types, and rejection types against Swan's API reference and reviewed conditional requirements against the Account memberships overview. |
 
-One example where I questioned the AI-generated output was the requirement for `consentRedirectUrl`. Reviewing the [Add a membership](https://docs.swan.io/topics/accounts/memberships/guide-add-one/#api-add) guide revealed potentially conflicting instructions for view-only memberships, which I flagged for Engineering in task 3.
+One example where I questioned the AI-generated output was the requirement for `consentRedirectUrl`. Reviewing the [Add a membership](https://docs.swan.io/topics/accounts/memberships/guide-add-one/#api-add) guide revealed potentially conflicting instructions for view-only memberships, which I flagged for the Engineering team in task 3.
 
 ### What I couldn't verify
 
-- The intended meaning of the dash (`-`) symbol in the card permissions matrix.
+- The intended meaning of the dash (`-`) symbol in the permissions table of the Managing cards section.
 - The availability of notification details to partner support agents and the applicable escalation procedures.
 - The runtime behavior of the GraphQL mutation, rejection scenarios, and consent requirements for view-only memberships.
 
